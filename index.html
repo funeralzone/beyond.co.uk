@@ -26,14 +26,13 @@ a{color:#F4EFE6}a:hover{color:#F2B33D}
 .grid{grid-template-columns:repeat(3, 1fr) !important}
 .foot{flex-direction:row !important;justify-content:space-between;align-items:baseline;width:100%}
 .horizon{min-height:121px !important;margin-top:24px !important}
-.hero h1{font-size:clamp(120px, 20vw, 184px) !important}
 .sun{left:auto !important;right:max(24px, calc((100% - 1280px) / 2 + 24px)) !important;margin-left:0 !important;width:200px !important;height:100px !important;border-radius:100px 100px 0 0 !important}
 .hero{padding-top:64px !important}
 .shows{padding-top:56px !important}
 }
 @media (min-width: 900px){
 .hero{padding-top:88px !important}
-.hero h1{font-size:clamp(150px, 13vw, 184px) !important}
+.hero h1{font-size:min(calc((100vw - 48px) * 0.16), clamp(150px, 13vw, 184px)) !important}
 .sun{left:auto !important;right:max(48px, calc((100% - 1280px) / 2 + 24px)) !important;margin-left:0 !important;width:240px !important;height:120px !important;border-radius:120px 120px 0 0 !important}
 .shows{padding-top:64px !important}
 .foot{flex-direction:row !important;justify-content:space-between;align-items:baseline;width:100%}
@@ -44,7 +43,7 @@ a{color:#F4EFE6}a:hover{color:#F2B33D}
 <div style="min-height: 100vh; box-sizing: border-box; background: #0D1320; color: #F4EFE6; font-family: 'Manrope', system-ui, sans-serif; display: flex; flex-direction: column; overflow: hidden">
 
   <main class="hero" style="flex: 1 0 auto; width: 100%; max-width: 1280px; margin: 0 auto; box-sizing: border-box; padding: 40px 24px 0; display: flex; flex-direction: column; justify-content: flex-end; gap: 28px">
-    <h1 style="margin: 0; font-family: 'Syne', sans-serif; font-weight: 800; font-size: clamp(64px, 13vw, 184px); line-height: 0.9; letter-spacing: -0.04em">beyond</h1>
+    <h1 style="margin: 0; font-family: 'Syne', sans-serif; font-weight: 800; font-size: calc((100vw - 48px) * 0.16); line-height: 0.9; letter-spacing: -0.04em">beyond</h1>
     <p style="margin: 0; max-width: 560px; font-size: clamp(18px, 2vw, 22px); line-height: 1.5; color: #C9CFDA">Original stories for the screen.</p>
   </main>
 
